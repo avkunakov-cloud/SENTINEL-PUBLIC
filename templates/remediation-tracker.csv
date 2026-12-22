@@ -1,0 +1,2 @@
+finding_id,risk_id,action,owner,priority,due_date,change_approval_ref,acceptance_criteria,verification_method,verification_result,evidence_id,status
+EXAMPLE-F001,EXAMPLE-R001,Perform an authorized isolated restore exercise,Example owner,High,2027-01-31,Pending approval,Demonstrate recovery within the agreed target,Review timed restore evidence,Not assessed,,Open

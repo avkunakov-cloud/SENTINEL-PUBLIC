@@ -1,0 +1,2 @@
+risk_id,asset_or_service,risk_statement,evidence_id,existing_controls,likelihood,impact,risk_rating,rationale,owner,treatment,review_date,status
+EXAMPLE-R001,Fictional file service,Recovery may exceed business target,EXAMPLE-E001,Daily backup,Medium,High,High,Restore time has not been verified,Example owner,Mitigate,2027-01-31,Open
